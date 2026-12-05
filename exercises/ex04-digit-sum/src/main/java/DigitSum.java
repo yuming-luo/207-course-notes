@@ -21,7 +21,13 @@ public class DigitSum {
      * @return the sum of its decimal digits
      */
     public static int digitSum(int n) {
-        // TODO: complete
-        return 0;
+        String abs = Long.toString(Math.abs((long) n));
+        int i = 0;
+        int result = 0;
+        while (i < abs.length()){
+            result += Character.digit(abs.charAt(i), 10);
+            i++;
+        }
+        return result;
     }
 }
